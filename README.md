@@ -7,7 +7,7 @@ The goal is to adapt the base Llama-2 model to better follow user instructions i
 
 ---
 
-## 🚀 Key Features
+## Key Features
 - **Model:** `NousResearch/Llama-2-7b-chat-hf`
 - **Dataset:** `tatsu-lab/alpaca` (52,000 instructions and demonstrations)
 - **Fine-Tuning Method:** Parameter-Efficient Fine-Tuning (PEFT) using **LoRA**
@@ -16,7 +16,7 @@ The goal is to adapt the base Llama-2 model to better follow user instructions i
 
 ---
 
-## ⚙️ Setup and Installation
+## Setup and Installation
 
 ### 1. Prerequisites
 - Python 3.8 or later
@@ -35,7 +35,7 @@ pip install transformers accelerate datasets peft bitsandbytes safetensors trl
 
  - You need a Hugging Face account and an access token to download the Llama-2 model.
 
-## 📚 Usage
+## Usage
 
  - The workflow is divided into two main steps: training the model and then running inference.
 
@@ -51,7 +51,7 @@ pip install transformers accelerate datasets peft bitsandbytes safetensors trl
 
  - Fine-tunes the adapter on the Alpaca dataset
 
- - 👉 The output is not a new 7B-parameter model, but a small lightweight adapter file (~20MB).
+    The output is not a new 7B-parameter model, but a small lightweight adapter file (~20MB).
 
 ### Step 2: Running Inference
 
@@ -61,4 +61,4 @@ pip install transformers accelerate datasets peft bitsandbytes safetensors trl
 
  - Applies your saved adapter on top of it
 
- - 👉 The combined model can then be used to generate text that follows your fine-tuned instructions.
+ - The combined model can then be used to generate text that follows your fine-tuned instructions.
